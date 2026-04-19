@@ -13,7 +13,7 @@ function NotFound() {
       <div style={{ fontSize: 48, marginBottom: 16 }}>🏛</div>
       <h1 className="page-title" style={{ textAlign: 'center' }}>Página não encontrada</h1>
       <p className="page-sub" style={{ textAlign: 'center' }}>
-        A rota acessada não existe neste portal.
+        A rota acessada não existe.
       </p>
     </div>
   );

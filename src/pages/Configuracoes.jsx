@@ -61,7 +61,7 @@ export default function Configuracoes() {
 
       {saved && (
         <div className="alert-success">
-          ✅ Preferências salvas com sucesso!
+          Preferências salvas com sucesso!
         </div>
       )}
 

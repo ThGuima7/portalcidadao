@@ -64,7 +64,7 @@ export default function Home() {
 
   return (
     <div className="page">
-      <h1 className="page-title">Painel de Desempenho Municipal</h1>
+      <h1 className="page-title">Painel de Desempenho Municipal - Atualizado GitHub</h1>
       <p className="page-sub">
         Dados do exercício 2025–2026 · Municipio do ALÉM
       </p>
